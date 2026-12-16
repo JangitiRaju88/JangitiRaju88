@@ -59,7 +59,15 @@ I'm a passionate **Web Designer & Frontend Developer** who loves crafting clean,
 
 ## 🏆 GitHub Trophies
 
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=JangitiRaju88&theme=tokyonight&no-frame=true&margin-w=10&column=4)
+<div align="center">
+
+  <a href="https://github.com/JangitiRaju88">
+    <img src="https://gitshine.com/trophy?username=JangitiRaju88&theme=tokyonight&no-frame=true&no-bg=true&column=4&margin-w=15&margin-h=15" alt="GitHub Trophies" width="100%" />
+  </a>
+
+  <br/>
+
+  <sub>Celebrating my contributions, achievements and developer journey.</sub>
 
 </div>
 
