@@ -57,19 +57,50 @@ I'm a passionate **Web Designer & Frontend Developer** who loves crafting clean,
 
 
 
-## 🏆 GitHub Trophies
+## Developer Achievements
 
-<div align="center">
+<p align="center">
+  <b>ENGINEERING · INNOVATION · GROWTH</b>
+</p>
 
-  <a href="https://github.com/JangitiRaju88">
-    <img src="https://gitshine.com/trophy?username=JangitiRaju88&theme=tokyonight&no-frame=true&no-bg=true&column=4&margin-w=15&margin-h=15" alt="GitHub Trophies" width="100%" />
-  </a>
+<table align="center">
+  <tr>
+    <td width="50%">
+      <h3>💻 Frontend Engineering</h3>
+      <p>Building responsive, modern and user-centric web experiences.</p>
+      <code>HTML</code>
+      <code>CSS</code>
+      <code>JavaScript</code>
+      <code>Bootstrap</code>
+    </td>
+    <td width="50%">
+      <h3>⚡ Dynamic Development</h3>
+      <p>Developing database-driven websites with backend integration.</p>
+      <code>PHP</code>
+      <code>MySQL</code>
+      <code>SQL</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>🔀 Version Control</h3>
+      <p>Managing repositories, source code and development workflows.</p>
+      <code>Git</code>
+      <code>GitHub</code>
+    </td>
+    <td width="50%">
+      <h3>🚀 Project Delivery</h3>
+      <p>Transforming creative ideas into functional digital experiences.</p>
+      <code>Design</code>
+      <code>Develop</code>
+      <code>Deploy</code>
+    </td>
+  </tr>
+</table>
 
-  <br/>
-
-  <sub>Celebrating my contributions, achievements and developer journey.</sub>
-
-</div>
+<p align="center">
+  <i>Driven by curiosity. Defined by continuous improvement.</i>
+</p>
 
 ---
 
